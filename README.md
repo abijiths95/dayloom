@@ -2,6 +2,12 @@
 
 An iPhone app (iOS 17+) that keeps your birthdays, anniversaries, events and other occasions, and reminds you when you choose.
 
+| Upcoming | All occasions | New occasion | Settings |
+| --- | --- | --- | --- |
+| <img src="docs/screenshots/upcoming.png" width="200" alt="Upcoming screen grouped by Today, This week, This month and Later"> | <img src="docs/screenshots/all.png" width="200" alt="All occasions list with search and type filters"> | <img src="docs/screenshots/new-occasion.png" width="200" alt="New occasion form with type, date and reminders"> | <img src="docs/screenshots/settings.png" width="200" alt="Settings with default reminders, import and backup"> |
+
+The screenshots use sample data.
+
 ## Features
 
 - Save occasions with a title, date, type (birthday, anniversary, event, other), optional year and notes.
