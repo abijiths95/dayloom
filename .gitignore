@@ -1,0 +1,16 @@
+# Xcode
+*.xcodeproj/
+xcuserdata/
+DerivedData/
+build/
+build-device/
+.build/
+*.xcworkspace/xcuserdata/
+
+# macOS
+.DS_Store
+
+# Secrets / local config
+.env
+*.p12
+*.mobileprovision

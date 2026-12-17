@@ -1,0 +1,47 @@
+name: Dayloom
+options:
+  bundleIdPrefix: com.abijiths
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  Dayloom:
+    type: application
+    platform: iOS
+    sources:
+      - Dayloom
+    settings:
+      base:
+        DEVELOPMENT_TEAM: YFYVM59DXT
+        CODE_SIGN_STYLE: Automatic
+        PRODUCT_BUNDLE_IDENTIFIER: com.abijiths.dayloom
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_KEY_CFBundleDisplayName: Dayloom
+        INFOPLIST_KEY_NSContactsUsageDescription: Dayloom reads birthdays and anniversaries from your contacts so you can add them as reminders. Nothing leaves your phone.
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
+  DayloomTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - DayloomTests
+    dependencies:
+      - target: Dayloom
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.abijiths.dayloom.tests
+        SWIFT_VERSION: "5.0"
+schemes:
+  Dayloom:
+    build:
+      targets:
+        Dayloom: all
+        DayloomTests: [test]
+    test:
+      targets:
+        - DayloomTests
