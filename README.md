@@ -17,6 +17,7 @@ The screenshots use sample data.
 - Age or anniversary count shown when the year is known (can be turned off).
 - Light, dark or system appearance.
 - Import birthdays, anniversaries and other dates from Contacts (Settings, or the empty Upcoming screen). You choose which to add. Anything already in the app is marked "Added", so importing again never duplicates. A year that is missing or a placeholder in Contacts is treated as unknown. Contacts access is read-only and nothing leaves the phone.
+- Home Screen widget (small, medium and large) showing your next occasions with countdowns. Add it by long-pressing the Home Screen, tapping +, and choosing Dayloom. It refreshes whenever the app changes your occasions and again each night.
 - Backup and restore from Settings (see below).
 - Everything is stored on the device. Reminders are local notifications, so no account or network is needed.
 
@@ -57,5 +58,4 @@ xcodebuild test -project Dayloom.xcodeproj -scheme Dayloom \
 
 ## Not included yet
 
-- Home screen widget.
 - Appearance customisation from the design.
